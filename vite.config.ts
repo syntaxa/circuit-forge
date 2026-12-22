@@ -16,6 +16,27 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.png', 'icon-192.png', 'icon-512.png'],
+      workbox: {
+        runtimeCaching: [
+          {
+            // Сохраняем только открытые иллюстрации, чтобы не загружать всю базу при установке.
+            urlPattern: ({ request, sameOrigin, url }) =>
+              sameOrigin &&
+              request.destination === 'image' &&
+              url.pathname.startsWith(new URL('exercise-images/', self.location.href).pathname) &&
+              url.pathname.endsWith('.png'),
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'circuit-forge-exercise-images',
+              expiration: {
+                maxEntries: 100,
+                maxAgeSeconds: 365 * 24 * 60 * 60,
+                purgeOnQuotaError: true,
+              },
+            },
+          },
+        ],
+      },
       manifest: {
         name: 'Circuit Forge',
         short_name: 'Circuit Forge',
