@@ -114,7 +114,7 @@
       "id": "88",
       "name": "Windscreen Wipers",
       "version": "v1",
-      "status": "generated-awaiting-user-review",
+      "status": "superseded",
       "file": "88-v1.png",
       "specific": "Lying on back, both shoulders flat on floor, arms extended to sides on floor, straight legs together lifted and tilted to one side above floor. Elevated front three-quarter view.",
       "prompt": "Scientific-educational square fitness app illustration legible at 280×280. Image 1 is style and character reference only: same adult male, short dark hair, featureless face, gray T-shirt, navy shorts, white socks and gray sneakers; clean thin outlines, pale blue background with lighter blue circle and dark blue inset border. Whole body visible, one person, one frozen pose, correct anatomy and physically coherent contacts. No text, arrows, motion trails, extra limbs or multiple panels. Only equipment specified.\n\nPrimary request: illustrate Windscreen Wipers. Lying on back, both shoulders flat on floor, arms extended to sides on floor, straight legs together lifted and tilted to one side above floor. Elevated front three-quarter view."
@@ -149,7 +149,7 @@
       "prompt": "Scientific instructional square exercise illustration matching reference image 1: same man, gray shirt, navy shorts, blue circle and frame. Windscreen Wipers: ONE single man lies on his back, exactly ONE head and one torso. Arms extend sideways on floor, both shoulders on floor. Two straight legs held together and tilted to one side in the air. View from above at a slight angle; no second person, no duplicate head, no extra limbs, no text or arrows.",
       "version": "v2",
       "file": "88-v2.png",
-      "status": "generated-awaiting-user-review"
+      "status": "superseded"
     }
   ]
 }
